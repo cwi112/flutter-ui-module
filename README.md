@@ -1,11 +1,10 @@
 # flutter_ui_module
 
-Reusable UI widgets and extensions for Flutter
+Flutter에서 자주 쓰는 짧은 코드를 확장 함수로 모은 모듈입니다.
 
-## Getting Started
+| 확장 | 예 |
+|---|---|
+| 화면 크기 | `context.deviceWidth`, `context.deviceHeight`, `context.statusBarHeight` |
+| 시간 | `2.seconds`, `300.milliseconds`, `2.5.days` |
 
-For help getting started with Flutter development, view the online
-[documentation](https://flutter.dev/).
-
-For instructions integrating Flutter modules to your existing applications,
-see the [add-to-app documentation](https://flutter.dev/docs/development/add-to-app).
+코드는 [`lib/extensions/`](lib/extensions)에 있습니다.
